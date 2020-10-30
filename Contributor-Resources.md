@@ -22,6 +22,8 @@ For example, adding a Weekly Update report to the project documentation might lo
 * **code(*language*)** : commits which add source code to the repository [Example: `code(python): adding MyScript.py` ]
 * **data** : commits which add data to the repository
 * **doc** : commits which add documentation to the repository
+* **fix** : commits which fix issues in source code
+* **revise** : commits which fix or modify existing documentation, data, etc.
 
 *Prefixing makes it much easier to search and filter commits if you need to go back and find one in the future.*
 
