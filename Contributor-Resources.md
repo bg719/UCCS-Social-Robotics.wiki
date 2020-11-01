@@ -1,6 +1,7 @@
 # Source Control
 ### Resources
 * Download [GitHub Desktop](https://desktop.github.com)
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## Contribution Standards
 ### Branches
