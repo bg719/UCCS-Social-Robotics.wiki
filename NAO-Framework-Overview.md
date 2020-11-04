@@ -1,3 +1,5 @@
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/03/2020*
+
 ## Help Links:
 * [Key Concepts](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/former-naoqi-framework/key-concepts#naoqi-overview)
 * [Python API](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/sdks/python-sdk/naoqi-python-api)
