@@ -48,10 +48,10 @@ Where:
 
 ```
 [ 
-    [time(sec), time(usec)],
-    [azimuth(rad), elevation(rad), confidence, energy],
-    [Head Position[6D]] in FRAME_TORSO,
-    [Head Position[6D]] in FRAME_ROBOT
+  [time(sec), time(usec)],
+  [azimuth(rad), elevation(rad), confidence, energy],
+  [Head Position[6D]] in FRAME_TORSO,
+  [Head Position[6D]] in FRAME_ROBOT
 ]
 ```
 * Maximum theoretical accuracy is 10 degrees
