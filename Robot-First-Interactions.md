@@ -22,6 +22,7 @@ Side Notes:
 All in all, it seems like connecting to the robot will be the most difficult part. Even when connected, the software you run can take time to actually have an effect on the robot, so be patient. If it appears not to be working, some things you can do are: hold the center button for ~3 seconds. It will make a sound and go into crouch position. My understanding is that this is a "soft" reboot. Going further, you can hold it for ~10 seconds and it will completely shut off. Hold on to the robot while doing this as it will fall over immediately! This is a "hard" reset. You then just wait a few seconds and press the middle the middle button again to turn it back on. This can potentially help, but I still need to figure out a consistent approach to its connection. It appears the current Senior Design team working on this has the same issues as well.
 
 Best of luck,
+
 Will
 
 # &lt;Next person&gt;
