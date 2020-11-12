@@ -25,7 +25,7 @@ Best of luck,
 
 Will
 
-# Andrew;
+# Andrew
 I worked on the robot yesterday at 11/11. I played with the Robot 2 which has better connectivity that Will mentioned. While working on the robot, it still needs an ethernet cord to connect to the robot. I could not find any other ways to have the robot perform it's action without an ethernet cord. I ran Choreographe to program the robot to walk,sit,stand, and speak. Choreographe has code blocks for certain actions the robot can do like sitting,standing up, walking,etc. For the robot to  speak, I embedded a python code block. The code blocks in Choreographe allows you to connect to each other based on how you want to the robot to  execute some actions. Also, in Choreographe, I was able to access the robot's camera to show it's surroundings. 
 
 # &lt;Next person&gt;
