@@ -1,6 +1,6 @@
-# [[🏠|Home]] [[📝|Guidelines]] [[🤖|NAO Framework Overview]]
+# [[🏠|Home]] [[📝|Contribution Guidelines]] [[🤖|NAO Framework Overview]]
 ## Contributor Resources
-* [[Guidelines|Guidelines]]
+* [[Contribution Guidelines|Contribution Guidelines]]
 ## **Developer Resources**
 * [[NAO Framework Overview|NAO Framework Overview]]
   - [[NAOqi Audio API|NAOqi Audio API]]
