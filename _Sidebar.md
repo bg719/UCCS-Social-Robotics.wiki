@@ -1,4 +1,4 @@
-### **[[Home|Home]]**
+## [[🏠|Home]]
 ## Contributor Resources
 * [[General|Contributor Resources]]
 ## **Developer Resources**
