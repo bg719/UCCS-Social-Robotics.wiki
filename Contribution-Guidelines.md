@@ -35,7 +35,7 @@ For example, adding a Weekly Update report to the project documentation might lo
 * **code(*language*)** : commits which add source code to the repository [Example: `code(python): adding MyScript.py` ]
 * **data** : commits which add data to the repository
 * **doc** : commits which add documentation to the repository
-* **feature** : pull requests which add a new source code feature
+* **feat** : pull requests which add a new source code feature
 * **fix** : commits which fix issues in source code
 * **revise** : commits which fix or modify existing documentation, data, etc.
 
