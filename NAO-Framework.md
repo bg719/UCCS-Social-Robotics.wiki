@@ -64,3 +64,7 @@ csrutil enable
 ```
 
 15) Restart your Mac normally and you're all done!
+
+### Tips:
+
+* Do not try to setup a PyCharm environment using the Python 2.7 interpreter and the NAO SDK. It causes issues with locating the environment variables you set previously and neither the Python console in PyCharm, nor running Python directly from Terminal will work.  
