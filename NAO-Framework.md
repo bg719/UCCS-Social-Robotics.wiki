@@ -90,11 +90,9 @@ import naoqi
 If you don't get any errors from running this command, proceed to the next step. If you get an error saying that the `naoqi` module cannot be found, run the following commands to see your environment variables:
 ```py
 import os
-```
-```py
 print(os.environ)
 ```
-If the values for `PYTHONPATH`, `DYLD_LIBRARY_PATH`, and `QI_SDK_PREFIX` don't point to the location of the Python SDK in your file system, redo steps 2-4 from the [installation guide](#Installing the Python SDK on Mac) to set your environment variables, then start at step 1 again.
+If the values for `PYTHONPATH`, `DYLD_LIBRARY_PATH`, and `QI_SDK_PREFIX` don't point to the location of the Python SDK in your file system, redo steps 2-4 from the [installation guide](#Installing-the-Python-SDK-on-Mac) to set your environment variables, then start at step 1 again.
 
 3) Import the `ALProxy` module:
 ```py
