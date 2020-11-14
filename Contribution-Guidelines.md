@@ -32,7 +32,7 @@ For example, adding a Weekly Update report to the project documentation might lo
 * **bug** : pull requests or commits which fix a bug in source code
 * **chore** : commits related to updating the repository structure or organization, maintenance, etc.
 * **clean** : commits which remove content from the repository
-* **code(*language*)** : commits which add source code to the repository [Example: `code(python): adding MyScript.py` ]
+* **code(*language-abbreviation*)** : commits which add source code to the repository [Example: `code(py): adding MyScript.py`]
 * **data** : commits which add data to the repository
 * **doc** : commits which add documentation to the repository
 * **feat** : pull requests which add a new source code feature
