@@ -10,7 +10,7 @@
 
 In order to install the NAOqi Python SDK on a Mac, perform the following steps:
 
-1) If you do not already have `Python 2.7` installed for your local user, download it [here](https://www.python.org/downloads/release/python-2718/) and install it. DO NOT use the global copy that comes with macOS (`usr/bin/python`), instead use `usr/local/bin/python` once you've installed it.
+1) If you do not already have [Python 2.7](https://www.python.org/downloads/release/python-2718/) installed for your local user, download and install it. DO NOT use the global copy that comes with macOS (`usr/bin/python`), instead use `usr/local/bin/python` once you've installed it.
 
 2) Restart your Mac and hold down the `Command` and `R` keys as it reboots to boot into Recovery Mode. 
 
@@ -23,7 +23,7 @@ csrutil disable
 
 5) Restart your Mac again, letting it boot normally. Login again once booted.
 
-6) Download the latest release of the NAOqi Python SDK for Mac [here](https://www.softbankrobotics.com/emea/en/support/nao-6/downloads-softwares).
+6) Download the [latest release](https://www.softbankrobotics.com/emea/en/support/nao-6/downloads-softwares) of the NAOqi Python SDK for Mac.
 
 7) Extract the `.tar` file and move it wherever you would like to keep it on your file system.
 
