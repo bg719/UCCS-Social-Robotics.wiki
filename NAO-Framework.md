@@ -57,3 +57,10 @@ cd /
 import naoqi
 ```
 If you don't get any error messages, then you have successfully installed the SDK. 
+
+14) Exit Python and close your `Terminal` window. Repeat steps 2-4, but run the following command instead:
+```
+csrutil enable
+```
+
+15) Restart your Mac normally and you're all done!
