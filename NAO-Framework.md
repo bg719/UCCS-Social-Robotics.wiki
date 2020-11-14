@@ -65,7 +65,7 @@ csrutil enable
 
 15) Restart your Mac normally and you're all done!
 
-*See also [Setup PyCharm](#Setup-PyCharm-on-Mac)*
+*See also [Setup PyCharm on Mac](#Setup-PyCharm-on-Mac)*
 
 
 ## "Hello, World!" using the Python SDK on Mac
