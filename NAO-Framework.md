@@ -73,7 +73,7 @@ csrutil enable
 
 ## "Hello, World!" using the Python SDK on Mac
 
-*&lt; Put robot connection instructions here &gt;*
+&lt;*Put robot connection instructions here*&gt;
 
 Once you have the IP address of the robot, open `Terminal` and run the following commands (assuming you followed the installation tutorial above).
 
