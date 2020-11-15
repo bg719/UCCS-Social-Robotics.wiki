@@ -2,7 +2,7 @@
 # Mac
 &lt;*Put robot connection instructions here*&gt;
 
-Once you have the IP address of the robot, open `Terminal` and run the following commands (assuming you followed the installation tutorial above).
+Once you have the IP address of the robot, open `Terminal` and run the following commands (assuming you followed the [[installation tutorial|NAO Framework#Installing-the-Python-SDK-on-Mac]]).
 
 1) Go to your root directory and open a new Python IDLE window:
 ```
