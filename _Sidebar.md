@@ -2,7 +2,7 @@
 ## Contributor Resources
 * [[Contribution Guidelines|Contribution Guidelines]]
 ## **Developer Resources**
-#### [[NAO Framework]]
+### [[NAO Framework]]
   * Modules
     - [[NAOqi Audio API]]
   * Tutorials
