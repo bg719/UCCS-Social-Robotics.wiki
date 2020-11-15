@@ -3,7 +3,7 @@
 * [[Contribution Guidelines|Contribution Guidelines]]
 ## **Developer Resources**
 * [[NAO Framework]]
-  - Modules
+  - **Modules**
     * [[NAOqi Audio API]]
-  - Tutorials
+  - **Tutorials**
     * [["Hello, World!" using Python SDK]]
