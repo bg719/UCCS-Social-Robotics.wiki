@@ -14,7 +14,7 @@ In order to install the NAOqi Python SDK on a Mac, perform the following steps:
 
 2) Restart your Mac and hold down the `Command` and `R` keys as it reboots to boot into Recovery Mode. 
 
-3) Login to your user account, then open `Terminal` by selecting `Utilities > Terminal` from the menu at the top left of the screen.
+3) Login to your user account, then open `Terminal` by selecting `Utilities > Terminal` from the title bar menu at the top left of the screen.
 
 4) Run the following command:
 ```
@@ -121,15 +121,15 @@ motion.moveTo(0.5, 0, 0)
 
 ## Setup PyCharm on Mac
 
-1) In the `New Project` setup dialog window, expand the `Python Interpreter` section and select the `Existing interpreter` option. Click the three dots to the right of the `Interpreter` selection drop down to open the `Add Python Interpreter` dialog. 
+1) In the `New Project` setup dialog window, expand the `Python Interpreter` section and select the `Existing interpreter` option. Click the three dots to the right of the `Interpreter` selection dropdown to open the `Add Python Interpreter` dialog. 
 
-2) In the `Add Python Interpreter` dialog window, click the three dots to the right of the `Interpreter` selection drop down at the top to open the `Select Python Interpreter` dialog window. 
+2) In the `Add Python Interpreter` dialog window, click the three dots to the right of the `Interpreter` selection dropdown at the top to open the `Select Python Interpreter` dialog window. 
 
 3) In the path entry field enter: `/usr/local/bin/python` and click `OK`.
 
 4) Finish setting up your project's settings.
 
-5) Once the project opens, select `PyCharm > Preferences` from the menu at the top of the screen.
+5) Once the project opens, select `PyCharm > Preferences` from the title bar menu at the top of the screen.
 
 6) In the `Preferences` dialog window, expand the `Project: <your-project-name>` section, then select `Python Interpreter`. 
 
