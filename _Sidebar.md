@@ -4,3 +4,5 @@
 ## **Developer Resources**
 * [[NAO Framework|NAO Framework]]
   - [[NAOqi Audio API|NAOqi Audio API]]
+  - Tutorials
+    * [["Hello, World!" using Python SDK on Mac]]
