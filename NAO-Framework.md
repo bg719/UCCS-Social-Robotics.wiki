@@ -1,12 +1,14 @@
 *Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/14/2020*
 
-## SoftBank Resource Links:
+# SoftBank Resource Links:
 * [Key Concepts](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/former-naoqi-framework/key-concepts#naoqi-overview)
 * [Python API](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/sdks/python-sdk/naoqi-python-api)
 * Python SDK: [Installation Guide](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/sdks/python-sdk/python-sdk-installation-guide) | [Tutorials](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/other-tutorials/python-sdk-tutorials#python-tutorials) | [Examples](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/other-tutorials/python-sdk-tutorials/python-sdk-examples)
 
 
-## Installing the Python SDK on Mac
+# Installing the Python SDK on Linux
+
+# Installing the Python SDK on Mac
 
 In order to install the NAOqi Python SDK on a Mac, perform the following steps:
 
@@ -65,4 +67,6 @@ csrutil enable
 
 15) Restart your Mac normally and you're all done!
 
-> *See also [[Setup PyCharm on Mac|Setup PyCharm#Mac]], [["Hello, World!" using Python SDK on Mac|"Hello, World!" using Python SDK#Mac]]*
+> *See also [["Hello, World!" using Python SDK on Mac|"Hello, World!" using Python SDK#Mac]], [[Setup PyCharm on Mac|Setup PyCharm#Mac]]*
+
+# Installing the Python SDK on Windows
