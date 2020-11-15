@@ -1,3 +1,5 @@
+# Linux
+# Mac
 &lt;*Put robot connection instructions here*&gt;
 
 Once you have the IP address of the robot, open `Terminal` and run the following commands (assuming you followed the installation tutorial above).
@@ -46,3 +48,5 @@ motion = ALProxy("ALMotion", "<IP of your robot>", 9559)
 motion.moveInit()
 motion.moveTo(0.5, 0, 0)
 ```
+
+# Windows
