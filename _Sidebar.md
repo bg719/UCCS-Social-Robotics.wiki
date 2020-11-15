@@ -6,4 +6,5 @@
   - **Modules**
     * [[NAOqi Audio API]]
   - **Tutorials**
+    * [[Setup PyCharm]]
     * [["Hello, World!" using Python SDK]]
