@@ -78,7 +78,8 @@ print(os.environ["QI_SDK_PREFIX"])
 ```
 Check the paths that are printed to ensure they match the paths given in step 5 and fix them if they do not.
 
-**Next step, [Installing Robot Settings on Linux](#Installing-Robot-Settings-on-Linux)**
+**Next step: [Installing Robot Settings on Linux](#Installing-Robot-Settings-on-Linux)**
+
 > *See also [["Hello, World!" using Python SDK on Linux|"Hello, World!" using Python SDK#Linux]], [[Setup PyCharm on Linux|Setup PyCharm#Linux]]*
 
 ## Installing the Python SDK on Mac
@@ -89,7 +90,7 @@ In order to install the NAOqi Python SDK on a Mac, perform the following steps:
 
 2) Restart your Mac and hold down the `Command` and `R` keys as it reboots to boot into Recovery Mode. 
 
-3) Login to your user account, then open `Terminal` by selecting `Utilities > Terminal` from the title bar menu at the top left of the screen.
+3) Login to your user account, then open Terminal by selecting `Utilities > Terminal` from the title bar menu at the top left of the screen.
 
 4) Run the following command:
 ```
@@ -104,7 +105,7 @@ csrutil disable
 
 8) Right click on the NAOqi SDK folder, then press the `Option` key. Click the `Copy "lib" as Pathname"` option. 
 
-9) Open `Terminal` and look at the top of the window to see if you are running a `bash` or `zsh` shell.
+9) Open Terminal and look at the top of the window to see if you are running a `bash` or `zsh` shell.
 
 10) Run the following commands if you are using a `zsh` shell. For a `bash` shell, run the same commands replacing `.zshenv` with `.bash_profile`. Also replace `<paste_sdk_path>` in each command by pasting (`Command` and `V`) the SDK path you copied previously.  
 ```
@@ -128,19 +129,29 @@ cd /
 ```
 
 13) In Python, run:
-```
+```py
 import naoqi
 ```
 If you don't get any error messages, then you have successfully installed the SDK. 
 
-14) Exit Python and close your `Terminal` window. Repeat steps 2-4, but run the following command instead:
+If you receive an error message saying that the `naoqi` module cannot be found, run the following commands:
+```py
+import os
+print(os.environ["PYTHONPATH"])
+print(os.environ["DYLD_LIBRARY_PATH"])
+print(os.environ["QI_SDK_PREFIX"])
+```
+Check the paths that are printed to ensure they match the paths given in step 10 and repeat step 10 to fix them if they do not.
+
+14) Exit Python and close your Terminal window. Repeat steps 2-4, but run the following command instead:
 ```
 csrutil enable
 ```
 
 15) Restart your Mac normally and you're all done!
 
-**Next step, [Installing Robot Settings on Mac](#Installing-Robot-Settings-on-Mac)**
+**Next step: [Installing Robot Settings on Mac](#Installing-Robot-Settings-on-Mac)**
+
 > *See also [["Hello, World!" using Python SDK on Mac|"Hello, World!" using Python SDK#Mac]], [[Setup PyCharm on Mac|Setup PyCharm#Mac]]*
 
 ## Installing the Python SDK on Windows
