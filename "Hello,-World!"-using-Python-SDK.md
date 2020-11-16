@@ -1,3 +1,5 @@
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/16/2020*
+
 # Linux
 # Mac
 &lt;*Put robot connection instructions here*&gt;
