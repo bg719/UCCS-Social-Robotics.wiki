@@ -1,4 +1,4 @@
-*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/14/2020*
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/16/2020*
 
 ## SoftBank Resource Links:
 * [Key Concepts](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/former-naoqi-framework/key-concepts#naoqi-overview)
@@ -7,6 +7,79 @@
 
 
 ## Installing the Python SDK on Linux
+
+> *NOTE: For best results, use a Ubuntu 16.04 Linux distribution.*
+
+Before you begin, ensure your system is up to date and that you've installed Python 2.7. If you've already done so, you can move on to step 1, otherwise, open a Terminal (`Ctrl`+`Alt`+`T`) and run the following commands:
+
+* Update your system
+```
+sudo apt-get update
+```
+
+* Install Python
+```
+sudo apt-get install python
+```
+
+* Install Pip
+```
+sudo apt-get install python-pip
+```
+*Answer yes (Y) when asked whether you wish to continue.*
+
+* Install IDLE
+```
+sudo apt-get install idle
+```
+
+In order to install the NAOqi Python SDK on Linux, perform the following steps:
+
+1) Download the [latest release](https://www.softbankrobotics.com/emea/en/support/nao-6/downloads-softwares) of the NAOqi Python SDK for Linux.
+
+2) Extract the folder to the `Downloads` directory. Rename the extracted folder to `pynaoqi` at this point if you wish (if you do not rename the folder, simply use your folder name in place of `pynaoqi` in subsequent instructions). 
+
+3) Open a new Terminal and move the folder to the `/usr/lib` directory. You will be prompted for your administrator password after running the following command:
+```
+sudo mv ~/Downloads/pynaoqi /usr/lib/pynaoqi
+```
+
+4) From your home directory (you can ensure you are there by running `cd ~`) open your `.bashrc` for editing:
+```
+nano .bashrc
+```
+
+5) At the bottom of your `.bashrc` add the following lines:
+```
+export PYTHONPATH=${PYTHONPATH}:/usr/lib/pynaoqi/lib/python2.7/site-packages
+export QI_SDK_PREFIX=/usr/lib/pynaoqi
+```
+Press `Ctrl`+`X` and answer yes (Y) to save your changes.
+
+6) Restart your machine and log back in.
+
+7) Open a new Terminal and open IDLE by running:
+```
+idle
+```
+
+8) Attempt to import the Python SDK to verify that you've succeeded:
+```py
+import naoqi
+```
+
+If you don't get any error messages, then you have successfully installed the SDK. 
+
+If you receive an error message saying that the `naoqi` module cannot be found, run the following commands in IDLE:
+```py
+import os
+print(os.environ["PYTHONPATH"])
+print(os.environ["QI_SDK_PREFIX"])
+```
+Check the paths that are printed to ensure they match the paths given in step 5 and fix them if they do not.
+
+**Next step, [Installing Robot Settings on Linux](#Installing-Robot-Settings-on-Linux)**
+> *See also [["Hello, World!" using Python SDK on Linux|"Hello, World!" using Python SDK#Linux]], [[Setup PyCharm on Linux|Setup PyCharm#Linux]]*
 
 ## Installing the Python SDK on Mac
 
@@ -67,6 +140,30 @@ csrutil enable
 
 15) Restart your Mac normally and you're all done!
 
+**Next step, [Installing Robot Settings on Mac](#Installing-Robot-Settings-on-Mac)**
 > *See also [["Hello, World!" using Python SDK on Mac|"Hello, World!" using Python SDK#Mac]], [[Setup PyCharm on Mac|Setup PyCharm#Mac]]*
 
 ## Installing the Python SDK on Windows
+
+## Installing Robot Settings on Linux
+
+1) Download the [latest Robot Settings version](https://www.softbankrobotics.com/emea/en/support/nao-6/downloads-softwares) for Linux.
+
+2) Open a new Terminal and run the following commands:
+```
+cd ~/Downloads
+```
+```
+sudo chmod +x robot-settings-<your-version>-linux64-setup.run
+```
+*You will be prompted for your administrator password to run this command.*
+```
+./robot-settings-<your-version>-linux64-setup.run
+```
+3) Follow the installer instructions to finish installing the application.
+
+## Installing Robot Settings on Mac
+
+1) Download the [latest Robot Settings version](https://www.softbankrobotics.com/emea/en/support/nao-6/downloads-softwares) for Mac.
+
+2) Open the installer from your `Downloads` directory and follow the installer instructions to finish installing the application.
