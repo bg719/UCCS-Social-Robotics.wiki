@@ -1,4 +1,4 @@
-*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated 11/03/2020*
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated 11/17/2020*
 
 # Source Control
 ### Resources
@@ -32,7 +32,8 @@ For example, adding a Weekly Update report to the project documentation might lo
 * **bug** : pull requests or commits which fix a bug in source code
 * **chore** : commits related to updating the repository structure or organization, maintenance, etc.
 * **clean** : commits which remove content from the repository
-* **code(*language-abbreviation*)** : commits which add source code to the repository [Example: `code(py): adding MyScript.py`]
+* **code(*language-abbreviation*)** : commits which add source code to the repository 
+    > Example: `code(py): adding MyScript.py`
 * **data** : commits which add data to the repository
 * **doc** : commits which add documentation to the repository
 * **feat** : pull requests which add a new source code feature
