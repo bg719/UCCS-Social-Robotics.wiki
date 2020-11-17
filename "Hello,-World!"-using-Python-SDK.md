@@ -1,7 +1,10 @@
 *Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/16/2020*
 
-# Linux
-# Mac
+## Linux
+
+&nbsp;
+
+## Mac
 &lt;*Put robot connection instructions here*&gt;
 
 Once you have the IP address of the robot, open `Terminal` and run the following commands (assuming you followed the [[installation tutorial|NAO Framework#Installing-the-Python-SDK-on-Mac]]).
@@ -51,4 +54,6 @@ motion.moveInit()
 motion.moveTo(0.5, 0, 0)
 ```
 
-# Windows
+&nbsp;
+
+## Windows
