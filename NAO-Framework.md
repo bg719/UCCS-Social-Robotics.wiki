@@ -30,7 +30,7 @@ sudo apt-get install python
 ```
 sudo apt-get install python-pip
 ```
-*Answer yes (Y) when asked whether you wish to continue.*
+> *Answer Y (yes) when asked whether you wish to continue.*
 
 * Install IDLE
 ```
@@ -41,14 +41,14 @@ In order to install the NAOqi Python SDK on Linux, perform the following steps:
 
 1) Download the [latest release](https://www.softbankrobotics.com/emea/en/support/nao-6/downloads-softwares) of the NAOqi Python SDK for Linux.
 
-2) Extract the folder to the `Downloads` directory. Rename the extracted folder to `pynaoqi` at this point if you wish (if you do not rename the folder, simply use your folder name in place of `pynaoqi` in subsequent instructions). 
+2) Extract the folder to the `Downloads` directory. Rename the extracted folder to `pynaoqi` at this point if you wish (if you do not rename the folder, simply use  the default or your own folder name in place of `pynaoqi` in subsequent instructions). 
 
 3) Open a new Terminal and move the folder to the `/usr/lib` directory. You will be prompted for your administrator password after running the following command:
 ```
 sudo mv ~/Downloads/pynaoqi /usr/lib/pynaoqi
 ```
 
-4) From your home directory (you can ensure you are there by running `cd ~`) open your `.bashrc` for editing:
+4) From your home directory (you can ensure you are there by running `cd ~` ) open your `.bashrc` for editing:
 ```
 nano .bashrc
 ```
@@ -58,7 +58,7 @@ nano .bashrc
 export PYTHONPATH=${PYTHONPATH}:/usr/lib/pynaoqi/lib/python2.7/site-packages
 export QI_SDK_PREFIX=/usr/lib/pynaoqi
 ```
-Press `Ctrl`+`X` and answer yes (Y) to save your changes.
+> Press `Ctrl`+`X` to close the file and answer Y (yes) to save your changes.
 
 6) Restart your machine and log back in.
 
@@ -124,7 +124,7 @@ echo "export QI_SDK_PREFIX=<paste_sdk_path>" >> ~/.zshenv
 
 11) Go to `System Preferences > Security and Privacy` on your Mac and select the `Privacy` tab. Scroll down to `Developer Tools` and make sure the checkbox next to `Terminal` in the list on the right is selected. 
 
-12) Run the following commands to start Python:
+12) Run the following commands in Terminal to start Python:
 ```
 cd /
 ```
@@ -171,7 +171,7 @@ cd ~/Downloads
 ```
 sudo chmod +x robot-settings-<your-version>-linux64-setup.run
 ```
-*You will be prompted for your administrator password to run this command.*
+> *You will be prompted for your administrator password to run this command.*
 ```
 ./robot-settings-<your-version>-linux64-setup.run
 ```
