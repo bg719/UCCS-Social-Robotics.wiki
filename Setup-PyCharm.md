@@ -1,7 +1,10 @@
 *Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/15/2020*
 
-# Linux
-# Mac
+## Linux
+
+&nbsp;
+
+## Mac
 
 > *This tutorial assumes you've already completed the [[Python SDK installation|NAO Framework#Installing-the-Python-SDK-on-Mac]]*
 
@@ -38,4 +41,6 @@ If a window pops up warning that the safety of one or more of the modules cannot
 
 You should now be able to import the `naoqi` module.
 
-# Windows
+&nbsp;
+
+## Windows
