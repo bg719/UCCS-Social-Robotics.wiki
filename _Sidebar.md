@@ -1,4 +1,4 @@
-### [[Home]] 
+### [[🏠  Home|Home]] 
 ## **Contributor Resources**
 * [[Contribution Guidelines|Contribution Guidelines]]
 ## **Developer Resources**
