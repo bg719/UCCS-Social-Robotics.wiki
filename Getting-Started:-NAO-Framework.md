@@ -164,7 +164,7 @@ csrutil enable
 &nbsp;
 
 ## Installing the Python SDK on Windows
-*&lt;Instructions&gt;*
+*&lt;Instructions Needed&gt;*
 
 **Next step: [Installing Robot Settings on Windows](#Installing-Robot-Settings-on-Windows)**
 
