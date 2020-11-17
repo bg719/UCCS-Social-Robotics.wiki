@@ -2,11 +2,12 @@
 ## Contributor Resources
 * [[Contribution Guidelines|Contribution Guidelines]]
 ## **Developer Resources**
-* **[[NAO Framework]]**
-  - [[NAOqi Audio API]]
-  - **Tutorials**
-    * [[Setup PyCharm]]
-    * [["Hello, World!" using Python SDK]]
+**[[NAO Framework]]**
+* [[NAOqi Audio API]]
+* **Tutorials**
+  - [["Hello, World!" using Python SDK]]
+  - [[Setup PyCharm]]
+  - [[Using the Robot Settings Application]]
 ## **Project Documentation**
 * [[Requirements Analysis Brainstorm]]
 * [[Robot First Interactions]]
