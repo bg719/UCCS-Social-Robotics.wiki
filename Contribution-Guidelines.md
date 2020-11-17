@@ -55,7 +55,7 @@ For example, adding a Weekly Update report to the project documentation might lo
 
 *Before you try to merge your branch with another (particularly the `develop` branch) you should merge that branch into yours and resolve any merge conflicts. Once that's done, go ahead and merge your branch into the other.*
 
----
+&nbsp;
 
 # Code
 
@@ -74,7 +74,7 @@ For example, adding a Weekly Update report to the project documentation might lo
     - Provide references/links to documentation when available.
 * Whenever possible, if a custom utility is built, a Command Line or GUI interface should be provided. 
 
----
+&nbsp;
 
 # Documentation
 
