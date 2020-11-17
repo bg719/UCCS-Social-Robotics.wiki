@@ -6,7 +6,7 @@
 
 ## Mac
 
-> *This tutorial assumes you've already completed the [[Python SDK installation|NAO Framework#Installing-the-Python-SDK-on-Mac]]*
+> *This tutorial assumes you've already completed the [[Python SDK installation|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]]*
 
 1) In the `New Project` setup dialog window, expand the `Python Interpreter` section and select the `Existing interpreter` option. Click the three dots to the right of the `Interpreter` selection dropdown to open the `Add Python Interpreter` dialog. 
 
