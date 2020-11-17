@@ -81,7 +81,7 @@ import os
 print(os.environ["PYTHONPATH"])
 print(os.environ["QI_SDK_PREFIX"])
 ```
-Check the paths that are printed to ensure they match the paths given in step 5 and fix them if they do not.
+Check the paths that are printed to ensure they match the paths given in step 5 and fix them in your `.bashrc` if they do not.
 
 **Next step: [Installing Robot Settings on Linux](#Installing-Robot-Settings-on-Linux)**
 
