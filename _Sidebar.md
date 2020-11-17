@@ -1,4 +1,4 @@
-# [[🏠|Home]] [[📝|Contribution Guidelines]] [[🤖|NAO Framework]]
+# [[🏠|Home]] [[📝|Contribution Guidelines]] [[🤖|Getting Started: NAO Framework]]
 ## Contributor Resources
 * [[Contribution Guidelines|Contribution Guidelines]]
 ## **Developer Resources**
