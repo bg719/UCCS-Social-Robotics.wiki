@@ -10,6 +10,7 @@
   - [[Setup PyCharm]]
   - [[Using the Robot Settings Application]]
 ### **SIMYAN SDK**
+* [[Getting Started|Getting Started: SIMYAN SDK]]
 ## **Project Documents**
 * [[Requirements Analysis Brainstorm]]
 * [[Robot First Interactions]]
