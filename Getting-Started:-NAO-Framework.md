@@ -1,4 +1,4 @@
-*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/16/2020*
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/17/2020*
 
 ## On This Page:
 * Installing the Python SDK on [Linux](#Installing-the-Python-SDK-on-Linux) | [Mac](#Installing-the-Python-SDK-on-Mac) | [Windows](#Installing-the-Python-SDK-on-Windows)
@@ -164,6 +164,11 @@ csrutil enable
 &nbsp;
 
 ## Installing the Python SDK on Windows
+*&lt;Instructions&gt;*
+
+**Next step: [Installing Robot Settings on Windows](#Installing-Robot-Settings-on-Windows)**
+
+> *See also [["Hello, World!" using Python SDK on Windows|"Hello, World!" using Python SDK#Windows]], [[Setup PyCharm on Windows|Setup PyCharm#Windows]]*
 
 &nbsp;
 
@@ -184,6 +189,8 @@ sudo chmod +x robot-settings-<your-version>-linux64-setup.run
 ```
 3) Follow the installer instructions to finish installing the application.
 
+**Next step: [[Using the Robot Settings Application]]**
+
 &nbsp;
 
 ## Installing Robot Settings on Mac
@@ -192,6 +199,16 @@ sudo chmod +x robot-settings-<your-version>-linux64-setup.run
 
 2) Open the installer from your `Downloads` directory and follow the installer instructions to finish installing the application.
 
+**Next step: [[Using the Robot Settings Application]]**
+
 &nbsp;
 
 ## Installing Robot Settings on Windows
+
+1) Download the [latest Robot Settings version](https://www.softbankrobotics.com/emea/en/support/nao-6/downloads-softwares) for Windows.
+
+2) Open the installer from your `Downloads` directory and follow the installer instructions to finish installing the application.
+
+**Next step: [[Using the Robot Settings Application]]**
+
+&nbsp;
