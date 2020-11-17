@@ -7,7 +7,7 @@
 ## Mac
 &lt;*Put robot connection instructions here*&gt;
 
-Once you have the IP address of the robot, open `Terminal` and run the following commands (assuming you followed the [[installation tutorial|NAO Framework#Installing-the-Python-SDK-on-Mac]]).
+Once you have the IP address of the robot, open `Terminal` and run the following commands (assuming you followed the [[installation tutorial|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]]).
 
 1) Go to your root directory and open a new Python IDLE window:
 ```
@@ -26,7 +26,7 @@ If you don't get any errors from running this command, proceed to the next step.
 import os
 print(os.environ)
 ```
-If the values for `PYTHONPATH`, `DYLD_LIBRARY_PATH`, and `QI_SDK_PREFIX` don't point to the location of the Python SDK in your file system, close IDLE and redo steps 2-4 from the [[installation guide|NAO Framework#Installing-the-Python-SDK-on-Mac]] to set your environment variables, then start at step 1 again.
+If the values for `PYTHONPATH`, `DYLD_LIBRARY_PATH`, and `QI_SDK_PREFIX` don't point to the location of the Python SDK in your file system, close IDLE and redo steps 2-4 from the [[installation guide|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]] to set your environment variables, then start at step 1 again.
 
 3) Import the `ALProxy` module:
 ```py
