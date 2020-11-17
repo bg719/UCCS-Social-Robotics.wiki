@@ -1,5 +1,4 @@
-### [[Home]] | [[Contribution Guidelines]] | [[Getting Started: NAO Framework]]
-## Contributor Resources
+### [[Home]] 
 * [[Contribution Guidelines|Contribution Guidelines]]
 ## **Developer Resources**
 ### **NAO Framework**
