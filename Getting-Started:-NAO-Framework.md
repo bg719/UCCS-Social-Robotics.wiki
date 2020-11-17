@@ -17,23 +17,23 @@
 
 Before you begin, ensure your system is up to date and that you've installed Python 2.7. If you've already done so, you can move on to step 1, otherwise, open a Terminal (`Ctrl`+`Alt`+`T`) and run the following commands:
 
-* Update your system
+Update your system
 ```
 sudo apt-get update
 ```
 
-* Install Python
+Install Python
 ```
 sudo apt-get install python
 ```
 
-* Install Pip
+Install Pip
 ```
 sudo apt-get install python-pip
 ```
 > *Answer Y (yes) when asked whether you wish to continue.*
 
-* Install IDLE
+Install IDLE
 ```
 sudo apt-get install idle
 ```
