@@ -1,13 +1,13 @@
 *Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/16/2020*
 
 ## On This Page:
-* Installing the Python SDK on [Linux](#Installing-the-Python-SDK-on-Linux), [Mac](#Installing-the-Python-SDK-on-Mac), [Windows](#Installing-the-Python-SDK-on-Windows)
-* Installing Robot Settings for [Linux](#Installing-Robot-Settings-on-Linux), [Mac](#Installing-Robot-Settings-on-Mac), [Windows](#Installing-Robot-Settings-on-Windows)
+* Installing the Python SDK on [Linux](#Installing-the-Python-SDK-on-Linux) | [Mac](#Installing-the-Python-SDK-on-Mac) | [Windows](#Installing-the-Python-SDK-on-Windows)
+* Installing Robot Settings for [Linux](#Installing-Robot-Settings-on-Linux) | [Mac](#Installing-Robot-Settings-on-Mac) | [Windows](#Installing-Robot-Settings-on-Windows)
 
 ## SoftBank Resource Links:
 * [Key Concepts](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/former-naoqi-framework/key-concepts#naoqi-overview)
 * [Python API](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/sdks/python-sdk/naoqi-python-api)
-* Python SDK: [Installation Guide](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/sdks/python-sdk/python-sdk-installation-guide) | [Tutorials](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/other-tutorials/python-sdk-tutorials#python-tutorials) | [Examples](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/other-tutorials/python-sdk-tutorials/python-sdk-examples)
+* Python SDK [Installation Guide](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/sdks/python-sdk/python-sdk-installation-guide) | [Tutorials](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/other-tutorials/python-sdk-tutorials#python-tutorials) | [Examples](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/other-tutorials/python-sdk-tutorials/python-sdk-examples)
 
 &nbsp;
 
