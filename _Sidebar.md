@@ -5,7 +5,7 @@
 * [[Getting Started|Getting Started: NAO Framework]]
 * [[NAOqi Audio API]]
 
-**Tutorials**
+#### **Tutorials**
 * [["Hello, World!" using Python SDK]]
 * [[Setup PyCharm]]
 * [[Using the Robot Settings Application]]
