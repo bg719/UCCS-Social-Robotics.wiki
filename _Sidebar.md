@@ -1,8 +1,7 @@
 ### [[🏠  Home|Home]] 
 ## **Contributor Resources**
 * [[Contribution Guidelines|Contribution Guidelines]]
-## **Developer Resources**
-### **NAO Framework**
+## **NAO Framework**
 * [[Getting Started|Getting Started: NAO Framework]]
 * [[NAOqi Audio API]]
 
@@ -11,7 +10,7 @@
 * [[Setup PyCharm]]
 * [[Using the Robot Settings Application]]
 
-### **SIMYAN SDK**
+## **SIMYAN SDK**
 * [[Getting Started|Getting Started: SIMYAN SDK]]
 ## **Project Documents**
 * [[Requirements Analysis Brainstorm]]
