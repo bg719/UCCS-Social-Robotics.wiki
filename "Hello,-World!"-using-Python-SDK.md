@@ -1,11 +1,16 @@
-*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/16/2020*
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/17/2020*
 
 ## Linux
+> *For instructions on connecting to the robot and getting its IP address see [[Using the Robot Settings Application]].*
+
+*&lt;Instructions Pending&gt;*
+
+> *See also: [[Installing the NAO Python SDK on Linux|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Linux]], [[Setup PyCharm on Linux|Setup PyCharm#Linux]]*
 
 &nbsp;
 
 ## Mac
-&lt;*Put robot connection instructions here*&gt;
+> *For instructions on connecting to the robot and getting its IP address see [[Using the Robot Settings Application]].*
 
 Once you have the IP address of the robot, open `Terminal` and run the following commands (assuming you followed the [[installation tutorial|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]]).
 
@@ -54,6 +59,13 @@ motion.moveInit()
 motion.moveTo(0.5, 0, 0)
 ```
 
+> *See also: [[Installing the NAO Python SDK on Mac|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]], [[Setup PyCharm on Mac|Setup PyCharm#Mac]]*
+
 &nbsp;
 
 ## Windows
+> *For instructions on connecting to the robot and getting its IP address see [[Using the Robot Settings Application]].*
+
+*&lt;Instructions Needed&gt;*
+
+> *See also: [[Installing the NAO Python SDK on Windows|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Windows]], [[Setup PyCharm on Windows|Setup PyCharm#Windows]]*
