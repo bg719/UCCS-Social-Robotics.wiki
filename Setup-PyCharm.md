@@ -1,12 +1,16 @@
-*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/15/2020*
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/17/2020*
 
 ## Linux
+
+> *This tutorial assumes you've already completed the [[NAO Python SDK installation|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Linux]]*
+
+*&lt;Instructions Pending&gt;*
 
 &nbsp;
 
 ## Mac
 
-> *This tutorial assumes you've already completed the [[Python SDK installation|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]]*
+> *This tutorial assumes you've already completed the [[NAO Python SDK installation|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]]*
 
 1) In the `New Project` setup dialog window, expand the `Python Interpreter` section and select the `Existing interpreter` option. Click the three dots to the right of the `Interpreter` selection dropdown to open the `Add Python Interpreter` dialog. 
 
@@ -44,3 +48,7 @@ You should now be able to import the `naoqi` module.
 &nbsp;
 
 ## Windows
+
+> *This tutorial assumes you've already completed the [[NAO Python SDK installation|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Windows]]*
+
+*&lt;Instructions Needed&gt;*
