@@ -5,7 +5,7 @@
 
 *&lt;Instructions Pending&gt;*
 
-> *See also: [[Installing the NAO Python SDK on Linux|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Linux]], [[Setup PyCharm on Linux|Setup PyCharm#Linux]]*
+> *See also [[Installing the NAO Python SDK on Linux|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Linux]], [[Setup PyCharm on Linux|Setup PyCharm#Linux]]*
 
 &nbsp;
 
@@ -59,7 +59,7 @@ motion.moveInit()
 motion.moveTo(0.5, 0, 0)
 ```
 
-> *See also: [[Installing the NAO Python SDK on Mac|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]], [[Setup PyCharm on Mac|Setup PyCharm#Mac]]*
+> *See also [[Installing the NAO Python SDK on Mac|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Mac]], [[Setup PyCharm on Mac|Setup PyCharm#Mac]]*
 
 &nbsp;
 
@@ -68,4 +68,4 @@ motion.moveTo(0.5, 0, 0)
 
 *&lt;Instructions Needed&gt;*
 
-> *See also: [[Installing the NAO Python SDK on Windows|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Windows]], [[Setup PyCharm on Windows|Setup PyCharm#Windows]]*
+> *See also [[Installing the NAO Python SDK on Windows|Getting Started: NAO Framework#Installing-the-Python-SDK-on-Windows]], [[Setup PyCharm on Windows|Setup PyCharm#Windows]]*
