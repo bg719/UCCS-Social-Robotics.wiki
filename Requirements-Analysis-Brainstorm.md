@@ -10,7 +10,9 @@
 
 4. The robot needs to have sufficiently precise motor skills to be able to draw a picture.
 
-    4.1) The robot needs to be able to draw simple shapes such as a Circle, Square, Triangle, Rectangle.  
+    4.1) The robot needs to be able to draw simple shapes such as a Circle, Square, Triangle, Rectangle.
+    
+    * Indicate the complexity of the drawing that needs to be produced
 
 5. The robot needs to interact with a person by listening and generating verbal/body language responses.
 
