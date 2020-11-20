@@ -1,5 +1,10 @@
 *Rephrase using shall/should (shall = mandatory, should = desired)*
 
+1. *“Shall” is used only when application of a procedure is mandatory.*
+2. *“Should” is used only when application of a procedure is recommended.* 
+3. *“May” and “need not” are used only when application of a procedure is optional.*
+4. *“Will” indicates futurity and never indicates any degree of requirement for application of a procedure.*
+
 ## MVP High Level Requirements:
 
 1. The robot needs to be able to hold a writing utensil. 
