@@ -1,4 +1,4 @@
-*Rephrase using shall/should (shall = mandatory, should = desired)*
+*Rephrase using the following terminology:*
 
 1. *“Shall” is used only when application of a procedure is mandatory.*
 2. *“Should” is used only when application of a procedure is recommended.* 
