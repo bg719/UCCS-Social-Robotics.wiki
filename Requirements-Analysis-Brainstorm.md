@@ -1,3 +1,5 @@
+*Rephrase using shall/should (shall = mandatory, should = desired)*
+
 ## MVP High Level Requirements:
 
 1. The robot needs to be able to hold a writing utensil. 
