@@ -95,7 +95,7 @@ In order to install the NAOqi Python SDK on a Mac, perform the following steps:
 
 1) If you do not already have [Python 2.7](https://www.python.org/downloads/release/python-2718/) installed for your local user, download and install it. DO NOT use the global copy that comes with macOS (`usr/bin/python`), instead use `usr/local/bin/python` once you've installed it.
 
-2) Restart your Mac and hold down the `Command` and `R` keys as it reboots to boot into Recovery Mode. 
+2) Restart your Mac and hold down the `Command` + `R` keys as it reboots to boot into Recovery Mode. 
 
 3) Login to your user account, then open Terminal by selecting `Utilities > Terminal` from the title bar menu at the top left of the screen.
 
@@ -114,7 +114,7 @@ csrutil disable
 
 9) Open Terminal and look at the top of the window to see if you are running a `bash` or `zsh` shell.
 
-10) Run the following commands if you are using a `zsh` shell. For a `bash` shell, run the same commands replacing `.zshenv` with `.bash_profile`. Also replace `<paste_sdk_path>` in each command by pasting (`Command` and `V`) the SDK path you copied previously.  
+10) Run the following commands if you are using a `zsh` shell. For a `bash` shell, run the same commands replacing `.zshenv` with `.bash_profile`. Also replace `<paste_sdk_path>` in each command by pasting (`Command` + `V`) the SDK path you copied previously.  
 ```
 echo "export PYTHONPATH=<paste_sdk_path>/lib/python2.7/site-packages" >> ~/.zshenv
 ```
