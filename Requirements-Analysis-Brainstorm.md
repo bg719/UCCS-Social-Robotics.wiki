@@ -71,72 +71,74 @@
 
 ## Extensions High Level Requirements:
 
-1. The robot should be able to move to different locations in the environment. 
+1. The GPU shall be attached to the robot's body.  (GPU backpack)
 
-    1.1) The robot should be able to move laterally while drawing distinct objects within the picture. 
+2. The robot should be able to move to different locations in the environment. 
 
-    1.2) The robot should be able to autonomously generate instructions for how to move to the location of important objects within the environment (e.g. a drawing utensil or the drawing surface). 
+    2.1) The robot should be able to move laterally while drawing distinct objects within the picture. 
 
-&nbsp;
-
-2. The robot should be able to search for and locate a writing implement within its environment.
-
-    2.1) The robot should be able to identify writing implements within 2m of its current position. 
+    2.2) The robot should be able to autonomously generate instructions for how to move to the location of important objects within the environment (e.g. a drawing utensil or the drawing surface). 
 
 &nbsp;
 
-3. The robot may be able to move to and grab a writing implement identified in its environment.
+3. The robot should be able to search for and locate a writing implement within its environment.
+
+    3.1) The robot should be able to identify writing implements within 2m of its current position. 
+
+&nbsp;
+
+4. The robot may be able to move to and grab a writing implement identified in its environment.
     
-    3.1) The robot may be able to identify the orientation of a writing utensil relative to its hand.
+    4.1) The robot may be able to identify the orientation of a writing utensil relative to its hand.
 
-    3.2) The robot may be able to pick up a writing utensil with the correct orientation for drawing.
+    4.2) The robot may be able to pick up a writing utensil with the correct orientation for drawing.
 
-    3.3) The robot may be able to ask the person to hand it the color they want it to use to draw the next part of the image.  
+    4.3) The robot may be able to ask the person to hand it the color they want it to use to draw the next part of the image.  
 
 &nbsp; 
 
-4. The robot should be able to search for and locate the drawing surface in its environment.
+5. The robot should be able to search for and locate the drawing surface in its environment.
 
-    4.1) The robot should be able to identify a drawing surface within 5m of its starting position. 
-
-&nbsp;
-
-5. The robot should be able to move to the location of the drawing surface (whiteboard) and position itself correctly for drawing.
-
-    5.1) The robot should be able to identify the orientation of the drawing surface plane. 
-
-    5.2) The robot should be able to autonomously adjust its position in front of the drawing surface such that it is properly oriented for drawing. 
+    5.1) The robot should be able to identify a drawing surface within 5m of its starting position. 
 
 &nbsp;
 
-6. The robot should be able to distinguish different colored writing utensils (dry erase markers). 
+6. The robot should be able to move to the location of the drawing surface (whiteboard) and position itself correctly for drawing.
 
-    6.1) The robot should be able to autonomously pick a color to draw part of an image with.
+    6.1) The robot should be able to identify the orientation of the drawing surface plane. 
 
-    6.2) The robot's color selection should be able to be overridden by a verbal instruction from the person it is interacting with. 
-
-    6.3) The robot should be able to identify the following colors: black, blue, red, green, brown, purple, yellow.
+    6.2) The robot should be able to autonomously adjust its position in front of the drawing surface such that it is properly oriented for drawing. 
 
 &nbsp;
 
-7. The robot may be able to re-create line drawings composed of several objects.
+7. The robot should be able to distinguish different colored writing utensils (dry erase markers). 
 
-    7.1) The robot should to be able to re-create pre-defined line drawings composed of the simple shapes defined in MVP-4.
+    7.1) The robot should be able to autonomously pick a color to draw part of an image with.
 
-    7.2) The robot may be able to autonomously partition a pre-composed drawing into distinct objects that can be colored differently. 
+    7.2) The robot's color selection should be able to be overridden by a verbal instruction from the person it is interacting with. 
 
-    7.3) The robot may be able to receive verbal positioning instructions for a particular object in a multi-object composed drawing directed by the person.
-
-    7.4)  The robot may be able to create line drawings using a CV edge detection algorithm on images captured from its main camera in real time.
+    7.3) The robot should be able to identify the following colors: black, blue, red, green, brown, purple, yellow.
 
 &nbsp;
 
-8. The robot should be able to recognize appropriate times to interact with the person during the drawing process and interact accordingly. 
+8. The robot may be able to re-create line drawings composed of several objects.
 
-    8.1) The robot should be able to ask qualitative questions about the person's perception of the drawing. 
+    8.1) The robot should to be able to re-create pre-defined line drawings composed of the simple shapes defined in MVP-4.
 
-    8.2) 
+    8.2) The robot may be able to autonomously partition a pre-composed drawing into distinct objects that can be colored differently. 
+
+    8.3) The robot may be able to receive verbal positioning instructions for a particular object in a multi-object composed drawing directed by the person.
+
+    8.4)  The robot may be able to create line drawings using a CV edge detection algorithm on images captured from its main camera in real time.
 
 &nbsp;
 
-9. The GPU shall be attached to the robot's body.  (GPU backpack)
+9. The robot may be able to recognize appropriate times to interact with the person during the drawing process and interact accordingly. 
+
+    9.1) The robot may be able to ask qualitative questions about the person's perception of the drawing. 
+
+    9.2) The robot may be able to make contextual decisions on what to say or how to move during the interaction. 
+
+    9.3) The robot may be able to come up with meaningful responses to general questions related to the activity.
+
+
