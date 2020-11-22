@@ -41,6 +41,29 @@
 ## Use Case 2: Draw Picture
 
 #### Flow of Events:
+* Determine what is supposed to be drawn
+* Identify steps to create drawing
+* Execute drawing steps
+
+### Use Case 2.1: Draw Line
+
+#### Flow of Events:
+
+### Use Case 2.2: Draw Square
+
+#### Flow of Events:
+
+### Use Case 2.3: Draw Rectangle
+
+#### Flow of Events:
+
+### Use Case 2.4: Draw Circle
+
+#### Flow of Events:
+
+### Use Case 2.5: Draw Right Triangle
+
+#### Flow of Events:
 
 ---
 
@@ -74,4 +97,19 @@
 
 ---
 
-## Use Case 6:  
+## Use Case x: Listen for Command
+
+#### Flow of Events:
+* Listen for command to be given
+* Raise Event when command heard
+* Continue listening for next command
+
+---
+
+## Use Case xx: Raise Event
+
+#### Flow of Events:
+* Create event body
+* Raise event on broker
+
+---
