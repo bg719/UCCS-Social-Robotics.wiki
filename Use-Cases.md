@@ -53,15 +53,25 @@
 ## Use Case 4: Scan Environment
 
 #### Flow of Events:
+* Scan the drawing surface
+* Detect and recognize the drawing boundaries
+* Adjust position in front of drawing surface for proper drawing
+
 
 --- 
 
 ## Use Case 5: Identify Object
 
 #### Flow of Events:
+* Identify and recognize  writing implement
+* Identify and recognize the drawing surface
 
 ### Use Case 5.1: Identify Writing Implement
 
+#### Flow of events:
+* Recognize the writing implement's colors
+* Pick a color for a writing implement
+
 ---
 
-## Use Case 6: 
+## Use Case 6:  
