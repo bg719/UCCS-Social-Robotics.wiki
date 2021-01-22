@@ -1,4 +1,4 @@
-*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 11/03/2020*
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated: 1/21/2021*
 
 **Welcome to the UCCS-Social-Robotics wiki!**
 
