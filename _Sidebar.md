@@ -1,7 +1,8 @@
 ### [[🏠  Home|Home]]
 
-## **Contributor Resources**
+## **Resources**
 * [[Contribution Guidelines|Contribution Guidelines]]
+* [[Project Management|Project Management Resources]]
 
 ## **NAO Framework**
 * [[Getting Started|Getting Started: NAO Framework]]
