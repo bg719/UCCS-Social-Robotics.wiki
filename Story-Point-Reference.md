@@ -1,7 +1,7 @@
 *Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated 1/29/2021*
 
 ## Instructions:
-Use these example situations as a baseline for judging the estimated effort of your own tasks. In general, avoid trying to associate Story Point values with completion time. Instead, approach them from the perspective of a "level of effort" measurement for how hard a task is to accomplish. Think about the task/epic at hand and consider whether it is likely to require the same effort, less effort, twice as much effort, etc. as the most similar example in this list. Think carefully about the task/epic to avoid overlooking components, but also remember that estimation should be relatively quick and a high-level process. 
+Use these example situations as a baseline for judging the estimated effort of your own tasks. In general, avoid trying to associate Story Point values with completion time. Instead, approach them from the perspective of a "level of effort" measurement for how hard a task is to accomplish. Think about the task/epic at hand and consider whether it is likely to require the same effort, less effort, twice as much effort, etc. as the most similar example in this list. Think carefully about the task/epic to avoid overlooking components, but also remember that estimation should be relatively quick and a high-level process. When judging an epic, a simple method is simply to add up all the Story Points required for its subtasks.
 
 *As a rule of thumb, try to spend no more than 3 minutes estimating the Story Point effort for a task. Additionally, if you are tempted to assign more than 15-20 Story Points to a single task, it probably should be an epic instead with its own subtasks.*
 
