@@ -1,3 +1,5 @@
+*Author: [ancient-sentinel](https://github.com/ancient-sentinel)* - *Last Updated 1/29/2021*
+
 ## Instructions:
 Use these example situations as a baseline for estimating the requisite effort of your own tasks against. In general, avoid trying to associate Story Point values with completion time. Instead, approach them from the perspective of a "level of effort" measurement for how hard a task is to accomplish. Think about the task/epic at hand and consider whether it is likely to require the same effort, less effort, twice as much effort, etc. as the most similar example in this list. Think carefully about the task/epic to avoid overlooking components, but also remember that estimation should be relatively quick and a high-level process. 
 
