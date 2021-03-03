@@ -18,13 +18,10 @@ Please go to the following links and read the documentation. These are the core 
 		
   * Link: http://doc.aldebaran.com/libqi/guide/qicli.html
   * This link is for the qicli command line tool on the NAO robot. To use it, you must first connect to the robot via SSH. It provides access to services information and the ability to call service methods from the command line. 
-		SSH into robot:
-		
-
-			
-Connect to same network as robot
-			In terminal run: ssh nao@<ip-of-robot>
-			When prompted for a password, enter: nao
+  * SSH into robot:	
+    *Connect to same network as robot
+    * In terminal run: ssh nao@<ip-of-robot>
+    * When prompted for a password, enter: nao
 		
 		
 	
