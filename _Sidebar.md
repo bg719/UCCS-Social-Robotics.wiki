@@ -3,7 +3,6 @@
 ## **Resources**
 * [[Contribution Guidelines|Contribution Guidelines]]
 * [[Project Management|Project Management Resources]]
-* [[Story Point Reference]]
 
 ## **NAO Framework**
 * [[Getting Started|Getting Started: NAO Framework]]
@@ -17,6 +16,7 @@
 * [[Getting Started|Getting Started: SIMYAN SDK]]
 
 ## **Project Documents**
+* [[Story Point Reference]]
 * [[Requirements Analysis Brainstorm]]
 * [[Robot First Interactions]]
 * [[Software Use Cases Brainstorm|Use Cases Brainstorm]]
