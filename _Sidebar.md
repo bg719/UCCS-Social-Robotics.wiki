@@ -4,7 +4,10 @@
 * [[Contribution Guidelines|Contribution Guidelines]]
 * [[Project Management|Project Management Resources]]
 
-## **NAO Framework**
+## **SIMYAN SDK**
+* [[Getting Started|Getting Started: SIMYAN SDK]]
+
+## **NAOqi Framework**
 * [[Getting Started|Getting Started: NAO Framework]]
 * [[NAOqi Audio API]]
 #### **Tutorials**
@@ -12,8 +15,8 @@
 * [[Setup PyCharm]]
 * [[Using the Robot Settings Application]]
 
-## **SIMYAN SDK**
-* [[Getting Started|Getting Started: SIMYAN SDK]]
+## **qi Framework**
+* [Placeholder]
 
 ## **Project Documents**
 * [[Story Point Reference]]
