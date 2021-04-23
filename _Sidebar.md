@@ -3,6 +3,7 @@
 ## **Resources**
 * [[Contribution Guidelines|Contribution Guidelines]]
 * [[Project Management|Project Management Resources]]
+* [[NAO - Basics|NAO Basics]]
 
 ## **SIMYAN SDK**
 * [[Getting Started|Getting Started: SIMYAN SDK]]
