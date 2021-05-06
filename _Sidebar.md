@@ -5,10 +5,10 @@
 * [[Recommended Uses & Extensions]]
 * [[Known Issues]]
 #### **simutils**
-* [[Motion|simutils: Motion]]
-* [[Service|simutils: Service]]
-* [[Speech|simutils: Speech]]
-* [[Timer|simutils: Timer]]
+* [[motion|simutils: motion]]
+* [[service|simutils: service]]
+* [[speech|simutils: speech]]
+* [[timer|simutils: timer]]
 #### **Modules**
 * [[motion|SIMYAN: motion]]
 * [[simyan|SIMYAN: simyan]]
