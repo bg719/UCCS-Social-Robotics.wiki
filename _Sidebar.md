@@ -3,24 +3,49 @@
 ## **Resources**
 * [[Contribution Guidelines|Contribution Guidelines]]
 * [[Project Management|Project Management Resources]]
-* [[NAO - Basics|NAO Basics]]
 
 ## **SIMYAN SDK**
 * [[Getting Started|Getting Started: SIMYAN SDK]]
+* [[Recommended Uses & Extensions]]
+* [[Known Issues]]
+#### **simutils**
+* [[Motion|simutils: Motion]]
+* [[Service|simutils: Service]]
+* [[Speech|simutils: Speech]]
+* [[Timer|simutils: Timer]]
+#### **Modules**
+* [[motion|SIMYAN: motion]]
+* [[simyan|SIMYAN: simyan]]
+* [[speech|SIMYAN: speech]]
+* [[vision|SIMYAN: vision]]
 
 ## **Jetson Nano**
-* [Placeholder]
+* [[Installing OS|Jetson Nano: Installing OS]]
+* [[Setup and Maintenance|Jetson Nano: Setup and Maintenance]]
+* [[Installing qi Framework|Jetson Nano: Installing qi Framework]]
+* [[Compiling Source Code|Jetson Nano: Compiling Source Code]]
+
+## NAO
+* [[NAO - Basics|NAO Basics]]
+* [[Tips, Tricks, & Best Practices]]
 
 ## **NAOqi Framework**
 * [[Getting Started|Getting Started: NAO Framework]]
-* [[NAOqi Audio API]]
 #### **Tutorials**
 * [["Hello, World!" using Python SDK]]
 * [[Setup PyCharm]]
 * [[Using the Robot Settings Application]]
+#### **APIs**
+* [[NAOqi Audio API]]
 
 ## **qi Framework**
-* [Placeholder]
+* [[qi Overview]]
+* [[qicli]]
+* [[qibuild]]
+
+## Utilities
+* [[Studio Tool Kit]]
+* [[Robot Jumpstarter]]
 
 ## **Project Documents**
 * [[Story Point Reference]]
