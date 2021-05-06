@@ -1,9 +1,5 @@
 ### [[🏠  Home|Home]]
 
-## **Resources**
-* [[Contribution Guidelines|Contribution Guidelines]]
-* [[Project Management|Project Management Resources]]
-
 ## **SIMYAN SDK**
 * [[Getting Started|Getting Started: SIMYAN SDK]]
 * [[Recommended Uses & Extensions]]
@@ -46,6 +42,10 @@
 ## Utilities
 * [[Studio Tool Kit]]
 * [[Robot Jumpstarter]]
+
+## **Resources**
+* [[Contribution Guidelines|Contribution Guidelines]]
+* [[Project Management|Project Management Resources]]
 
 ## **Project Documents**
 * [[Story Point Reference]]
