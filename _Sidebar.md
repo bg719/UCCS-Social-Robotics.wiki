@@ -2,7 +2,7 @@
 
 ## **SIMYAN SDK**
 * [[Getting Started|Getting Started: SIMYAN SDK]]
-* [[Recommended Uses & Extensions]]
+* [[Recommended Uses & Extensions|Recommended Uses and Extensions]]
 * [[Known Issues]]
 #### **simutils**
 * [[motion|simutils: motion]]
