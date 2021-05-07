@@ -33,6 +33,7 @@
 * [[Using the Robot Settings Application]]
 #### **APIs**
 * [[NAOqi Audio API]]
+* [[NAOqi Vision API]]
 
 ## **qi Framework**
 * [[qi Overview]]
