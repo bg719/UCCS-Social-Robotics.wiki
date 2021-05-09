@@ -19,7 +19,7 @@ Topic:
 
 **qiChat syntax for setting up a topic:**
 
-  topic: ~introduction ()
+ ``` topic: ~introduction () ```
 
 **qiChatBuilder syntax for setting up a topic:**
 
@@ -32,7 +32,7 @@ Language:
 
 **qiChat syntax for setting up a language:**
 
-language: enu
+```language: enu```
 
 **qiChatBuilder syntax for setting up a language:**
 
@@ -46,7 +46,7 @@ Concept:
 
 **qiChat syntax for setting up a concept:**
 
- concept: (color) [red white green blue]
+ ```concept: (color) [red white green blue]```
 
 **qiChatBuilder syntax for setting up a concept:**
 
@@ -59,7 +59,7 @@ Dialog:
 
 **qiChat syntax for setting up a dialog between the user and the robot:**
 
- u: (hello) hello human, pleased to meet you
+``` u: (hello) hello human, pleased to meet you```
 
 **qiChatBuilder syntax for setting up a dialog between the user and the robot:**
 
