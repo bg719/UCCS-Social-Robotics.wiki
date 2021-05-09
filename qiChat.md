@@ -1,1 +1,0 @@
-https://developer.softbankrobotics.com/pepper-naoqi-25/naoqi-developer-guide/naoqi-apis/naoqi-interaction-engines/aldialog/qichat-table-1
