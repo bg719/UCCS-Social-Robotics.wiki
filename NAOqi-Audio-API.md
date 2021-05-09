@@ -4,11 +4,15 @@
 
 ### Speech Recognition:
 
+https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/naoqi-apis/naoqi-audio/alspeechrecognition/alspeechrecognition-api
+
 * Pre-initialize with list of phrases that should be recognized by the robot
 * While operating, ALSpeechRecongition sets a boolean indicating whether a speaker is currently heard 
 * If a speaker is heard, the element of the known phrases list that best matches what is heard is placed in the key WordRecognizer and the key WordRecognizedAndGrammar
 
 ### Vocal Emotion Analysis
+
+https://developer.softbankrobotics.com/nao-naoqi-2-1/naoqi-developer-guide/naoqi-framework/naoqi-apis/naoqi-audio/alvoiceemotionanalysis
 
 * Emotion analysis independent of what is said by the speaker
     - Note: depends on ALSpeechRecognition for speech detection, so the module needs to be started
@@ -41,6 +45,8 @@ Where:
 		
 ### Sound Localization
 
+https://developer.softbankrobotics.com/nao-naoqi-2-1/naoqi-developer-guide/naoqi-framework/naoqi-apis/naoqi-audio/alsoundlocalization
+
 * Identifies the direction of any sound loud enough to be heard by the robot
 * Uses Time Difference Of Arrival (TDOA) from sounds detected by the robots four microphones to determine source location
 * Each time a sound is detected, the location is computed and published in an event
@@ -70,11 +76,15 @@ Where:
 
 ### Text-To-Speech
 
+https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/naoqi-apis/naoqi-audio/altexttospeech/altexttospeech-api
+
 * Allows the robot to speak
 * Sends commands to a text-to-speech engine and authorizes voice customization, resulting synthesis is sent to the robot's speakers
 * Can use tags in text to change ptich, speed, and volume in the middle of a sentence, add pauses between words, and change emphasis
 
 ### Animated Speech
+
+https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/naoqi-apis/naoqi-audio/alanimatedspeech
 
 * Allows the robot to talk in an expressive way
 * Process
