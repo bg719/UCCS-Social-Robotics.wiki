@@ -1,10 +1,10 @@
 
 What is QiChat?
-
+https://developer.softbankrobotics.com/pepper-naoqi-25/naoqi-developer-guide/naoqi-apis/naoqi-interaction-engines/aldialog/qichat-table-1
 
 **QiChat** is a script language used for verbal conversation between user and the NAO robot.
 ***
-https://developer.softbankrobotics.com/pepper-naoqi-25/naoqi-developer-guide/naoqi-apis/naoqi-interaction-engines/aldialog/qichat-table-1
+
 
 QiChat Introduction
 * Topic
@@ -19,7 +19,7 @@ Topic:
 
 **qiChat syntax for setting up a topic:**
 
-topic: ~introduction ()
+  topic: ~introduction ()
 
 **qiChatBuilder syntax for setting up a topic:**
 
@@ -72,6 +72,6 @@ Both qiChat and qiChatBuilder sets up the dialog between the user and the robot.
 
 **Note:**
 
-There are some special characters, syntaxes, and keywords used for the qiChat / qiChatBuilder. Refer to some of the special characters and syntaxes use for qiChat found in the GitHub wiki page: ‘qiChat’. 
+There are some special characters, syntaxes, and keywords used for the qiChat / qiChatBuilder. Refer to some of the special characters and syntaxes use for qiChat found in this GitHub wiki page above. 
 
 
