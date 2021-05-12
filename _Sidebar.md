@@ -9,7 +9,7 @@
 * [[service|simutils: service]]
 * [[speech|simutils: speech]]
 * [[timer|simutils: timer]]
-#### **Modules**
+#### **Service Modules**
 * [[motion|SIMYAN: motion]]
 * [[simyan|SIMYAN: simyan]]
 * [[speech|SIMYAN: speech]]
