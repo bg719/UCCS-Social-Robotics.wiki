@@ -14,6 +14,8 @@
 * [[simyan|SIMYAN: simyan]]
 * [[speech|SIMYAN: speech]]
 * [[vision|SIMYAN: vision]]
+#### **Tutorials**
+* [[qiChat syntaxes and qiChatBuilder]]
 
 ## **Jetson Nano**
 * [[Installing OS|Jetson Nano: Installing OS]]
