@@ -4,7 +4,7 @@
 * [[Getting Started|Getting Started: SIMYAN SDK]]
 * [[Recommended Uses & Extensions|Recommended Uses and Extensions]]
 * [[Known Issues]]
-#### **simutils**
+#### **simutils Package**
 * [[motion|simutils: motion]]
 * [[service|simutils: service]]
 * [[speech|simutils: speech]]
