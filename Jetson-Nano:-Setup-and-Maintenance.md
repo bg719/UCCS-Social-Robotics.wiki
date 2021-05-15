@@ -8,8 +8,7 @@ It is convenient to setup a wireless access point on the Jetson Nano for the NAO
 
 2. Add the wireless access point as a new connection by running the following command:
 
-*Replace &lt;wireless-interface&gt; with the wireless network interface (e.g. wlan0, wlan1, wlan2, etc.)*
-
+*Replace* `<wireless-interface>` *with the wireless network interface (e.g. wlan0, wlan1, wlan2, etc.)*
 
 ```
 nmcli con add type wifi ifname <wireless-interface> mode ap con-name nano-ap ssid NaoNano
